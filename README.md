@@ -2,7 +2,7 @@
 
 OMGNICE is a mobile app for ordering drinks online in just a few steps. It supports two roles: **customer** and **seller (admin)**.
 
-[View demo](https://drive.google.com/drive/folders/1Zij3l4-yOJ26DuHOO_blaBVp4LK1BBuf?usp=sharing)
+[View demo](https://drive.google.com/drive/folders/1Zij3l4-yOJ26DuHOO_blaBVp4LK1BBuf?usp=sharing) | [Test cases and bug report](TestCases_BugReport_OMGNICE.xlsx)
 
 ## Table of Contents
 
